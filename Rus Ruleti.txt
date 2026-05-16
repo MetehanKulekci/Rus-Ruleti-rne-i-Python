@@ -1,0 +1,59 @@
+import random
+mahkumlar=[]
+serbestler=[]
+infaz_edilen=''
+for i in range(6):
+    sec=input('Okunan mahkum ismini yaz')
+    mahkumlar.append(sec)                                                         #isimleri kaydediyor mahkumlara
+    print("secilen mahkum {} sahneye çıkartıldı.".format(sec))                    # {} amacı isim girmek
+print('ss subayı silahı çıkarıp rus ruleti için hazır hale getirdi')
+silah_patladı=0
+sayac=1                                                     # r nin kaçıncıda patladığını bulmak için(1 den başladı)
+r=random.randint(1,6)                                       # tek sefer için burada olmalı
+while silah_patladı == False:
+    # r=random.randint(1,6) eğer burada olursa her mahkum için rus ruleti olur
+    if r==sayac:        # sayac 1 de
+        print('booom ........... {}. Mahkum öldü .diğerleri kurtuldu'.format(sayac))
+        silah_patladı=True
+        print("olen = {}".format(mahkumlar[sayac-1]))
+    else:
+        print("Tık    {}. Mahkum kurtuldu {}. sıradakine geçildi".format(sayac,sayac+1))
+        print('kurtulan isim = {}'.format(mahkumlar[sayac - 1]))
+        sayac=sayac + 1   #sayac 2 de
+        #kurtulanlara x. şahsın ismini ekle (append)
+
+
+
+------------------------------------------------------------------------------------------------------------
+
+import random
+mahkumlar=[]
+serbestler=[]
+infaz_edilen=''
+
+for i in range(6):
+    sec=input('Okunan mahkum ismini yaz')
+    mahkumlar.append(sec)                                                         #isimleri kaydediyor mahkumlara
+    print("secilen mahkum {} sahneye çıkartıldı.".format(sec))                    # {} amacı isim girmek
+
+print('ss subayı silahı çıkarıp rus ruleti için hazır hale getirdi')
+silah_patladı=0
+sayac=1                                                     # r nin kaçıncıda patladığını bulmak için(1 den başladı)
+r=random.randint(1,6)                                       # tek sefer için burada olmalı
+while silah_patladı == False:
+     # r=random.randint(1,6) eğer burada olursa her mahkum için rus ruleti olur
+     if r==sayac:        # sayac 1 de
+         print('booom ........... {}. Mahkum öldü .diğerleri kurtuldu'.format(sayac))
+         silah_patladı=True
+         print("olen = {}".format(mahkumlar[sayac-1]))
+         infaz_edilen=mahkumlar[sayac-1]
+     else:
+         print("Tık    {}. Mahkum kurtuldu {}. sıradakine geçildi".format(sayac,sayac+1))
+         print('kurtulan isim = {}'.format(mahkumlar[sayac - 1]))
+         serbestler.append(mahkumlar[sayac - 1])     # hata düzeltilecek ödevi
+         sayac=sayac + 1   #sayac 2 de
+
+
+         #kurtulanlara x. şahsın ismini ekle (append)
+
+
